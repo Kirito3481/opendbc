@@ -714,7 +714,7 @@ class CAR(Platforms):
   )
   HYUNDAI_IONIQ_5_N = HyundaiCanFDPlatformConfig(
     [HyundaiCarDocs("Hyundai Ioniq 5 N (with HDA II) 2024", car_parts=CarParts.common([CarHarness.hyundai_s]))],
-    CarSpecs(wheelbase=3.00, steerRatio=14.26, tireStiffnessFactor=1.3),
+    CarSpecs(wheelbase=3.00, steerRatio=14.26, tireStiffnessFactor=0.7),
     flags=HyundaiFlags.EV,
   )
   HYUNDAI_TUCSON_2025 = HyundaiCanFDPlatformConfig(
